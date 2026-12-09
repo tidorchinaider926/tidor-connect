@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TIDOR CONNECT</string>
+    <string name="title_activity_main">TIDOR CONNECT</string>
+    <string name="package_name">com.tidor.connect</string>
+    <string name="custom_url_scheme">com.tidor.connect</string>
+</resources>
